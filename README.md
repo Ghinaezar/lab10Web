@@ -273,17 +273,6 @@ Evaluasi usability dilakukan berdasarkan lima skenario berikut:
 <img width="1917" height="933" alt="Cuplikan layar 2026-12-27 151706" src="https://github.com/user-attachments/assets/42a94197-4156-47c1-9711-69ce91ae1c7f" />
 <img width="1917" height="543" alt="Cuplikan layar 2026-12-27 150118" src="https://github.com/user-attachments/assets/f3f59d63-77f5-4cfe-90e7-78dbacceede6" />
 
-**Hasil evaluasi responden:**
-
-Bagian ini diisi setelah pengujian langsung oleh minimal tiga responden.
-
-| Responden | Keberhasilan Tugas | Waktu | Komentar |
-|---|---|---|---|
-| R1 | Belum diuji | - | - |
-| R2 | Belum diuji | - | - |
-| R3 | Belum diuji | - | - |
-
-Kuesioner menggunakan skala penilaian 1–5 sesuai instruksi modul.
 
 ## 10. Kesimpulan
 
